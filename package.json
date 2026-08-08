@@ -8,7 +8,8 @@
     "android": "expo start --android",
     "ios": "expo start --ios",
     "web": "expo start --web",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "subir": "git add . && git commit -m \"Actualización rápida\" && git push origin main"
   },
   "dependencies": {
     "@expo/metro-runtime": "~6.1.2",
